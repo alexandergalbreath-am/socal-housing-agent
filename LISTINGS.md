@@ -1,9 +1,10 @@
 # SoCal Housing Listings
 
-_Last checked: 2026-12-01 12:16 UTC — 259 total listing(s) tracked_
+_Last checked: 2026-12-02 11:05 UTC — 260 total listing(s) tracked_
 
 | Date Found | Address | City | Price/mo | Beds | Baths | Drive Time | Source | Link | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-02 | 2330 Vanguard Way Apt C104 | Costa Mesa | 4950 | 3 | 2.5 | 7 min | Realtor.com | [link](https://www.realtor.com/rentals/details/2330-Vanguard-Way-Apt-C104_Costa-Mesa_CA_92626_M26859-43005) |  |
 | 2026-11-30 | 1210 Citrus Pl | Costa Mesa | 5200 | 3 | 2.5 | 9 min | Realtor.com | [link](https://www.realtor.com/rentals/details/1210-Citrus-Pl_Costa-Mesa_CA_92626_M28588-51050) |  |
 | 2026-11-29 | Zillow We found 1 additional rental matching your search.͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏ |  | 5500.0 | 3.0 | 3.0 | Unknown (couldn't geocode address) | Zillow | [link](https://click.mail.zillow.com/f/a/_XkgC0YbE32db6YxcrU0qg~~/AAAAARA~/_2xnwcMGk0Ca_o6yGTRnf9FO85-K6_fZcmZbgQEqqwwhVtnHJKgAQcNiIfp7lZqixCkD2_minv3ZnSj7LTAEu-xIAhut1i9wVFviq_quh3mlHcsOD-rBdq-m_kifXSe-yVfqVJB9ubyYk5Iw7vFVXw~~?target=https%3A%2F%2Fwww.zillow.com%2F%3Frtoken%3D305b8eea-4837-4d53-acf7-684ea285c5ae%257EX1-ZU17tq6997o6i2x_5rw5l%26utm_campaign%3Demo-instantsearchdigest-rental%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261129-96e7524b-6479-4254-b5f7-6dc94e69b316%26utm_medium%3Demail%26utm_content%3Dheaderzillowlogo) |  |
 | 2026-11-24 | Zillow We found 1 additional rental matching your search.͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏ |  | 4750.0 | 4.0 | 3.0 | Unknown (couldn't geocode address) | Zillow | [link](https://click.mail.zillow.com/f/a/81bM2gbVuOfj2i6yk0ubGg~~/AAAAARA~/HjKDLlmMdzSuDiI3OAHIUUfJHUw9RmDWUm39fS9EmY_nrCK2tgJoLyaO4quGn2U17TeZP1AuxSEWuBRlwSXqLuwSoGLnNSARI8jZ6A0NGoCsnnodfCTAKmKqQUa1T6rdmyf5lPJUMrN7cqF5q7goHA~~?target=https%3A%2F%2Fwww.zillow.com%2F%3Frtoken%3D95ea2514-9ed9-436d-9ee7-b4640b897b73%257EX1-ZU17tq6997o6i2x_5rw5l%26utm_campaign%3Demo-instantsearchdigest-rental%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261124-5cb60cb6-d87b-4d92-b486-2167c300ea9c%26utm_medium%3Demail%26utm_content%3Dheaderzillowlogo) |  |
