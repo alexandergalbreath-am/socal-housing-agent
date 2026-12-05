@@ -1,9 +1,10 @@
 # SoCal Housing Listings
 
-_Last checked: 2026-12-05 00:01 UTC — 261 total listing(s) tracked_
+_Last checked: 2026-12-05 07:47 UTC — 262 total listing(s) tracked_
 
 | Date Found | Address | City | Price/mo | Beds | Baths | Drive Time | Source | Link | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-05 | Zillow 17 Plymouth 4 bd - 3 ba - 2,596 sqft͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  |  | 5700.0 | 4.0 | 3.0 | Unknown (couldn't geocode address) | Zillow | [link](https://click.mail.zillow.com/f/a/T9Z0IgMm8md0PnHfBz9HBA~~/AAAAARA~/5_uPrgbAlToFRyjh5Fy2BhI971G02cckQ4axUlB3s5dLx8m6pWFizKB_G2s319R4FSk9YjNybWyybFMVrfsn9CJBRZDbC3m_CQ8Me1X6J1fM28ADELfrZFVftibAxWNBg_XceZcVuwleJEHxMS312A~~?target=https%3A%2F%2Fwww.zillow.com%2F%3Frtoken%3Dc3031b0d-a81b-4804-8e3f-32a4085bb904%257EX1-ZU17tq6997o6i2x_5rw5l%26utm_campaign%3Demo-instant_home_recs_email_rent%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612050056280a68ef4387770737%26utm_medium%3Demail%26utm_content%3Dheaderzillowlogo) |  |
 | 2026-12-04 | Zillow 948 Vivid Ln 4 bd - 3 ba - 2,453 sqft͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌ |  | 5800.0 | 4.0 | 3.0 | Unknown (couldn't geocode address) | Zillow | [link](https://click.mail.zillow.com/f/a/CLcNOuggdmKSAqcbH5UJDw~~/AAAAARA~/yZTXp5wEvr7jvSK0iA2YMgPnDwjJwtLvgAzhYHIGyvAyabS_uASXoFL5mOxahL-3r1ECOI7VreeISVKtwRM4Kyu4K7WKs0tp4MmSZKqpy2k8PmrtH87oqk7BKo8rDplpYb3XACyYhZEXRigJcvdygg~~?target=https%3A%2F%2Fwww.zillow.com%2F%3Frtoken%3D54ed8eea-22e4-45aa-8167-bf816e503160%257EX1-ZU17tq6997o6i2x_5rw5l%26utm_campaign%3Demo-instant_home_recs_email_rent%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612040406202d0c96414520f526%26utm_medium%3Demail%26utm_content%3Dheaderzillowlogo) |  |
 | 2026-12-02 | 2330 Vanguard Way Apt C104 | Costa Mesa | 4950 | 3 | 2.5 | 7 min | Realtor.com | [link](https://www.realtor.com/rentals/details/2330-Vanguard-Way-Apt-C104_Costa-Mesa_CA_92626_M26859-43005) |  |
 | 2026-11-30 | 1210 Citrus Pl | Costa Mesa | 5200 | 3 | 2.5 | 9 min | Realtor.com | [link](https://www.realtor.com/rentals/details/1210-Citrus-Pl_Costa-Mesa_CA_92626_M28588-51050) |  |
