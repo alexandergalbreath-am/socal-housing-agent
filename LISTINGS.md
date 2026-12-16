@@ -1,9 +1,10 @@
 # SoCal Housing Listings
 
-_Last checked: 2026-12-15 03:58 UTC — 268 total listing(s) tracked_
+_Last checked: 2026-12-16 00:11 UTC — 269 total listing(s) tracked_
 
 | Date Found | Address | City | Price/mo | Beds | Baths | Drive Time | Source | Link | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-16 | 656 Wedge | Costa Mesa | 5300 | 3 | 3.0 | 3 min | Realtor.com | [link](https://www.realtor.com/rentals/details/656-Wedge_Costa-Mesa_CA_92627_M19982-33664) |  |
 | 2026-12-15 | 3832 Hamilton St | Irvine | 6000 | 5 | 2.5 | 13 min | Realtor.com | [link](https://www.realtor.com/rentals/details/3832-Hamilton-St_Irvine_CA_92614_M13012-81791) |  |
 | 2026-12-12 | Zillow 7 Shasta 4 bd - 3 ba - 3,080 sqft͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­ |  | 5600.0 | 4.0 | 3.0 | Unknown (couldn't geocode address) | Zillow | [link](https://click.mail.zillow.com/f/a/UTPA2N6RxXJs4I2OmofElg~~/AAAAARA~/sjTsGVeUotltDBOnOhmIDLhJ74WOhI4N6yI_DeaHkUTDd9ZLhrOFkcByEqvp5ltCOeWbW61rJbdsc6UHYreh81lXsIxVLr9pxr-8QXm7erXsWNDVDWmryBcM9X0R0pIkp-ZkJbc69DDxXD2fKYhXSg~~?target=https%3A%2F%2Fwww.zillow.com%2F%3Frtoken%3D00d4bcf9-caa1-4ea9-978f-c77c1d2a8cec%257EX1-ZU17tq6997o6i2x_5rw5l%26utm_campaign%3Demo-instant_home_recs_email_rent%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026121122530810ca5edf2f5763b8%26utm_medium%3Demail%26utm_content%3Dheaderzillowlogo) |  |
 | 2026-12-10 | Zillow 51 Cape Cod 4 bd - 3 ba - 2,182 sqft͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  |  | 5500.0 | 4.0 | 3.0 | Unknown (couldn't geocode address) | Zillow | [link](https://click.mail.zillow.com/f/a/OuJEsB0fsnbj8Ixogu0ehQ~~/AAAAARA~/f-3wodGgdP4N6pCP2KvCUiS6MMbP8CKc0dj59Aw_Swwl4Rcr2STvP34MvRMQhgXrrTehINBSFvKhRmjSuo-4_vlD7EA78nb3egl85IawTYMw_ygcq9IhL0t9rvxSHoxkxuOJG1lDyWn0zyP7ie7TGQ~~?target=https%3A%2F%2Fwww.zillow.com%2F%3Frtoken%3D086a588d-cad1-43bd-bf0f-1899bc6954ed%257EX1-ZU17tq6997o6i2x_5rw5l%26utm_campaign%3Demo-instant_home_recs_email_rent%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261210041553974bcca5cfeda4c9%26utm_medium%3Demail%26utm_content%3Dheaderzillowlogo) |  |
