@@ -1,10 +1,11 @@
 # SoCal Housing Listings
 
-_Last checked: 2026-12-17 19:33 UTC — 270 total listing(s) tracked_
+_Last checked: 2026-12-17 23:06 UTC — 271 total listing(s) tracked_
 
 | Date Found | Address | City | Price/mo | Beds | Baths | Drive Time | Source | Link | Notes |
 |---|---|---|---|---|---|---|---|---|---|
 | 2026-12-17 | 14 Corriente | Irvine | 5990 | 4 | 3.0 | 14 min | Realtor.com | [link](https://www.realtor.com/rentals/details/14-Corriente_Irvine_CA_92614_M19891-93146) |  |
+| 2026-12-17 | 3165 College Ave | Costa Mesa | 5000 | 3 | 2.5 | 10 min | Realtor.com | [link](https://www.realtor.com/rentals/details/3165-College-Ave_Costa-Mesa_CA_92626_M25517-51864) |  |
 | 2026-12-16 | 656 Wedge | Costa Mesa | 5300 | 3 | 3.0 | 3 min | Realtor.com | [link](https://www.realtor.com/rentals/details/656-Wedge_Costa-Mesa_CA_92627_M19982-33664) |  |
 | 2026-12-15 | 3832 Hamilton St | Irvine | 6000 | 5 | 2.5 | 13 min | Realtor.com | [link](https://www.realtor.com/rentals/details/3832-Hamilton-St_Irvine_CA_92614_M13012-81791) |  |
 | 2026-12-12 | Zillow 7 Shasta 4 bd - 3 ba - 3,080 sqft͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­͏‌  ﻿­ |  | 5600.0 | 4.0 | 3.0 | Unknown (couldn't geocode address) | Zillow | [link](https://click.mail.zillow.com/f/a/UTPA2N6RxXJs4I2OmofElg~~/AAAAARA~/sjTsGVeUotltDBOnOhmIDLhJ74WOhI4N6yI_DeaHkUTDd9ZLhrOFkcByEqvp5ltCOeWbW61rJbdsc6UHYreh81lXsIxVLr9pxr-8QXm7erXsWNDVDWmryBcM9X0R0pIkp-ZkJbc69DDxXD2fKYhXSg~~?target=https%3A%2F%2Fwww.zillow.com%2F%3Frtoken%3D00d4bcf9-caa1-4ea9-978f-c77c1d2a8cec%257EX1-ZU17tq6997o6i2x_5rw5l%26utm_campaign%3Demo-instant_home_recs_email_rent%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026121122530810ca5edf2f5763b8%26utm_medium%3Demail%26utm_content%3Dheaderzillowlogo) |  |
