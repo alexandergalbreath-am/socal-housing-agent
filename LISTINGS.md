@@ -1,6 +1,6 @@
 # SoCal Housing Listings
 
-_Last checked: 2026-12-22 08:33 UTC — 271 total listing(s) tracked_
+_Last checked: 2026-12-22 16:12 UTC — 271 total listing(s) tracked_
 
 | Date Found | Address | City | Price/mo | Beds | Baths | Drive Time | Source | Link | Notes |
 |---|---|---|---|---|---|---|---|---|---|
